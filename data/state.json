@@ -1,17 +1,11 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "slots": {
     "morning": false,
-    "noon": true,
+    "noon": false,
     "evening": false
   },
-  "postedKeys": [
-    "mydealz|https://www.mydealz.de/deals/planet-of-lana-ps4-ps5-at-ps-store-2864830",
-    "mydealz|https://www.mydealz.de/deals/radolfzell-am-bodensee-kostenlose-nutzung-des-stadtbusses-2-stunden-parken-jeden-freitag-sonntag-im-zeitraum-2711-31-lokal-2864815",
-    "mydealz|https://www.mydealz.de/deals/gog-crysis-remastered-trilogy-inkl-teil-1-2-und-3-pc-warhead-fur-499eur-2864818",
-    "mydealz|https://www.mydealz.de/deals/vodafone-netz-young-samsung-galasy-s26-im-allnetsms-flat-55gb-5g-fur-726eur-mit-gigakombi-606eur-2857789",
-    "mydealz|https://www.mydealz.de/deals/lipton-ice-tea-sparkling-peach-eistee-mit-kohlensaure-24-x-033l-spar-abo-2865017"
-  ],
+  "postedKeys": [],
   "postedHistory": [
     {
       "key": "mydealz|https://www.mydealz.de/deals/fiskars-teleskop-schneidgiraffe-upx86-240-410-cm-inkl-adapter-baumsage-fur-11879-eur-bei-bauhaus-tpg-gratis-pramie-2862145",
@@ -72,6 +66,26 @@
     {
       "key": "mydealz|https://www.mydealz.de/deals/wenn-aus-freundschaft-liebe-wachst-gratis-ebook-amazon-kindle-44-10000-bewertungen-2864835",
       "ts": 1795581671330
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/planet-of-lana-ps4-ps5-at-ps-store-2864830",
+      "ts": 1795913729834
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/radolfzell-am-bodensee-kostenlose-nutzung-des-stadtbusses-2-stunden-parken-jeden-freitag-sonntag-im-zeitraum-2711-31-lokal-2864815",
+      "ts": 1795913729834
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/gog-crysis-remastered-trilogy-inkl-teil-1-2-und-3-pc-warhead-fur-499eur-2864818",
+      "ts": 1795913729834
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/vodafone-netz-young-samsung-galasy-s26-im-allnetsms-flat-55gb-5g-fur-726eur-mit-gigakombi-606eur-2857789",
+      "ts": 1795913729834
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/lipton-ice-tea-sparkling-peach-eistee-mit-kohlensaure-24-x-033l-spar-abo-2865017",
+      "ts": 1795913729834
     }
   ]
 }
