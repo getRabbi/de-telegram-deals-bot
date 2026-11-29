@@ -1,41 +1,12 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "slots": {
     "morning": false,
     "noon": false,
-    "evening": true
+    "evening": false
   },
-  "postedKeys": [
-    "mydealz|https://www.mydealz.de/deals/amazon-prime-philips-oneblade-intimate-qp193030-fur-3299-eur-statt-3999-eur-im-lokalen-fachhandel-17-gunstiger-2865266",
-    "mydealz|https://www.mydealz.de/deals/6er-pack-old-spice-whitewater-deo-6x-50ml-bei-5-abos-nur-1088-eur-prime-sparabo-2854607",
-    "mydealz|https://www.mydealz.de/deals/jeanlen-rosemary-ginger-30ml-eau-de-parfum-lokal-bei-budni-hamburg-berlin-luneburg-10eur-ohne-app-mit-coupon-fur-7eur-2865402",
-    "mydealz|https://www.mydealz.de/deals/todimart-t3-abe-e-scooter-mit-bis-zu-20-kmh-36v-78ah-akku-30km-reichweite-85-zoll-reifen-fur-9020eur-aliexpress-2865369"
-  ],
+  "postedKeys": [],
   "postedHistory": [
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/fiskars-teleskop-schneidgiraffe-upx86-240-410-cm-inkl-adapter-baumsage-fur-11879-eur-bei-bauhaus-tpg-gratis-pramie-2862145",
-      "ts": 1795312032715
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/mercedes-amg-petronas-f1-x-lewis-hamilton-driver-trucker-cap-lila-einheitsgrosse-at-sportspar-2862146",
-      "ts": 1795312032715
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/flaconiparfumdreams-prada-lhomme-eau-de-toilette-100ml-o-50ml-5219eur-bzw-5499eur-150ml-9450eur-parfumo-herrendufte-topliste-platz-5-2862142",
-      "ts": 1795312032715
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/uvex-unisex-pace-stage-s-sportbrille-fahrradbrille-prime-2863757",
-      "ts": 1795312032715
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/gamegenic-magic-the-gathering-secrets-of-strixhaven-slipcase-album-18-prime-2863773",
-      "ts": 1795312032715
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/gopro-2er-pack-wiederaufladbarer-enduro-akku-hero13-black-aeur-offizielles-zubehor-prime-joybuy-2863779",
-      "ts": 1795312032715
-    },
     {
       "key": "mydealz|https://www.mydealz.de/deals/kensington-tablethulle-blackbelt-prime-2863777",
       "ts": 1795404521830
@@ -91,6 +62,22 @@
     {
       "key": "mydealz|https://www.mydealz.de/deals/lipton-ice-tea-sparkling-peach-eistee-mit-kohlensaure-24-x-033l-spar-abo-2865017",
       "ts": 1795913729834
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/amazon-prime-philips-oneblade-intimate-qp193030-fur-3299-eur-statt-3999-eur-im-lokalen-fachhandel-17-gunstiger-2865266",
+      "ts": 1795994974681
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/6er-pack-old-spice-whitewater-deo-6x-50ml-bei-5-abos-nur-1088-eur-prime-sparabo-2854607",
+      "ts": 1795994974681
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/jeanlen-rosemary-ginger-30ml-eau-de-parfum-lokal-bei-budni-hamburg-berlin-luneburg-10eur-ohne-app-mit-coupon-fur-7eur-2865402",
+      "ts": 1795994974681
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/todimart-t3-abe-e-scooter-mit-bis-zu-20-kmh-36v-78ah-akku-30km-reichweite-85-zoll-reifen-fur-9020eur-aliexpress-2865369",
+      "ts": 1795994974681
     }
   ]
 }

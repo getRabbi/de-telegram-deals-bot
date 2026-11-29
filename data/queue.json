@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
     {
       "key": "mydealz|https://www.mydealz.de/gutscheine/wieder-da-150-eur-neukundengutschrift-bei-swu-schwabenstrom-stadtwerke-ulm-fur-stromneuvertrag-50-eur-kwk-guthaben-abrufen-2865008",
@@ -2072,7 +2072,155 @@
           "#DeutschlandDeals"
         ]
       }
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/asus-grafikkarten-75-cashback-rx-9060-xt-16gb-white-fur-589eur-rx-9070-prime-evo-fur-811eur-9070-gre-fur-735eur-2885704",
+      "store": "MyDealz",
+      "title": "ASUS Grafikkarten (+7,5% Cashback): RX 9060 XT 16GB White für 589€ / RX 9070 Prime Evo für 811€ / 9070 GRE für 735€",
+      "imageUrl": "https://static.mydealz.de/threads/raw/eeb5J/2885704_1/re/1200x1200/qt/80/2885704_1.jpg",
+      "caption": "🆕 <b>New Deal | Neuer Deal 🇩🇪</b>\n\n<b>ASUS Grafikkarten (+7,5% Cashback): RX 9060 XT 16GB White für 589€ / RX 9070 Prime Evo für 811€ / 9070 GRE für 735€</b>\n🏪 MyDealz\n💶 Was: 622,71 € → <b>Now: 588,97 €</b>\n🔻 Save: 5%\n\n#NeueDeals #MyDealz #DeutschlandDeals",
+      "buttons": [
+        [
+          {
+            "text": "🔗 Open Deal | Deal öffnen",
+            "url": "https://www.mydealz.de/deals/asus-grafikkarten-75-cashback-rx-9060-xt-16gb-white-fur-589eur-rx-9070-prime-evo-fur-811eur-9070-gre-fur-735eur-2885704"
+          }
+        ],
+        [
+          {
+            "text": "📣 Channel",
+            "url": "https://t.me/ofryade"
+          }
+        ]
+      ],
+      "raw": {
+        "store": "MyDealz",
+        "storeTag": "MYDEALZ",
+        "title": "ASUS Grafikkarten (+7,5% Cashback): RX 9060 XT 16GB White für 589€ / RX 9070 Prime Evo für 811€ / 9070 GRE für 735€",
+        "now": "588,97 €",
+        "was": "622,71 €",
+        "discountPct": 5,
+        "isTop": false,
+        "url": "https://www.mydealz.de/deals/asus-grafikkarten-75-cashback-rx-9060-xt-16gb-white-fur-589eur-rx-9070-prime-evo-fur-811eur-9070-gre-fur-735eur-2885704",
+        "imageUrl": "https://static.mydealz.de/threads/raw/eeb5J/2885704_1/re/1200x1200/qt/80/2885704_1.jpg",
+        "hashtags": [
+          "#NeueDeals",
+          "#MyDealz",
+          "#DeutschlandDeals"
+        ]
+      }
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/3d-nand-tlc-pcie-40-nvme-ssd-mit-1tb-sandisk-optimus-gx-7100-2885527",
+      "store": "MyDealz",
+      "title": "146° - 3D NAND TLC PCIe 4.0 NVMe SSD mit 1TB: SANDISK Optimus GX 7100",
+      "imageUrl": "https://static.mydealz.de/threads/raw/SVGhR/2885527_1/re/1200x1200/qt/80/2885527_1.jpg",
+      "caption": "🔥 <b>Top Deal | Top-Angebot 🇩🇪</b>\n\n<b>146° - 3D NAND TLC PCIe 4.0 NVMe SSD mit 1TB: SANDISK Optimus GX 7100</b>\n🏪 MyDealz\n💶 Was: 179,99 € → <b>Now: 179,99 €</b>\n🔻 Save: 0%\n\n#TopDeals #MyDealz #DeutschlandDeals",
+      "buttons": [
+        [
+          {
+            "text": "🔗 Open Deal | Deal öffnen",
+            "url": "https://www.mydealz.de/deals/3d-nand-tlc-pcie-40-nvme-ssd-mit-1tb-sandisk-optimus-gx-7100-2885527"
+          }
+        ],
+        [
+          {
+            "text": "📣 Channel",
+            "url": "https://t.me/ofryade"
+          }
+        ]
+      ],
+      "raw": {
+        "store": "MyDealz",
+        "storeTag": "MYDEALZ",
+        "title": "146° - 3D NAND TLC PCIe 4.0 NVMe SSD mit 1TB: SANDISK Optimus GX 7100",
+        "now": "179,99 €",
+        "was": "179,99 €",
+        "discountPct": 0,
+        "isTop": true,
+        "url": "https://www.mydealz.de/deals/3d-nand-tlc-pcie-40-nvme-ssd-mit-1tb-sandisk-optimus-gx-7100-2885527",
+        "imageUrl": "https://static.mydealz.de/threads/raw/SVGhR/2885527_1/re/1200x1200/qt/80/2885527_1.jpg",
+        "hashtags": [
+          "#TopDeals",
+          "#MyDealz",
+          "#DeutschlandDeals"
+        ]
+      }
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/bei-muller-erhaltet-ihr-ab-morgen-30112026-ua-den-lavazza-espresso-fur-1499-eurkg-respektive-mit-der-muller-app-fur-1399-eurkg-2885688",
+      "store": "MyDealz",
+      "title": "Bei Müller erhaltet ihr ab morgen 30.11.2026 u.a. den Lavazza Espresso für 14,99 EUR/kg, respektive mit der Müller-App für 13,99 EUR/kg",
+      "imageUrl": "https://static.mydealz.de/threads/raw/0hrHU/2885688_1/re/1200x1200/qt/80/2885688_1.jpg",
+      "caption": "🆕 <b>New Deal | Neuer Deal 🇩🇪</b>\n\n<b>Bei Müller erhaltet ihr ab morgen 30.11.2026 u.a. den Lavazza Espresso für 14,99 EUR/kg, respektive mit der Müller-App für 13,99 EUR/kg</b>\n🏪 MyDealz\n💶 Was: 14,99 € → <b>Now: 14,99 €</b>\n🔻 Save: 0%\n\n#NeueDeals #MyDealz #DeutschlandDeals",
+      "buttons": [
+        [
+          {
+            "text": "🔗 Open Deal | Deal öffnen",
+            "url": "https://www.mydealz.de/deals/bei-muller-erhaltet-ihr-ab-morgen-30112026-ua-den-lavazza-espresso-fur-1499-eurkg-respektive-mit-der-muller-app-fur-1399-eurkg-2885688"
+          }
+        ],
+        [
+          {
+            "text": "📣 Channel",
+            "url": "https://t.me/ofryade"
+          }
+        ]
+      ],
+      "raw": {
+        "store": "MyDealz",
+        "storeTag": "MYDEALZ",
+        "title": "Bei Müller erhaltet ihr ab morgen 30.11.2026 u.a. den Lavazza Espresso für 14,99 EUR/kg, respektive mit der Müller-App für 13,99 EUR/kg",
+        "now": "14,99 €",
+        "was": "14,99 €",
+        "discountPct": 0,
+        "isTop": false,
+        "url": "https://www.mydealz.de/deals/bei-muller-erhaltet-ihr-ab-morgen-30112026-ua-den-lavazza-espresso-fur-1499-eurkg-respektive-mit-der-muller-app-fur-1399-eurkg-2885688",
+        "imageUrl": "https://static.mydealz.de/threads/raw/0hrHU/2885688_1/re/1200x1200/qt/80/2885688_1.jpg",
+        "hashtags": [
+          "#NeueDeals",
+          "#MyDealz",
+          "#DeutschlandDeals"
+        ]
+      }
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/playstation-dualsense-wireless-controller-grau-camouflage-2885682",
+      "store": "MyDealz",
+      "title": "101° - Playstation DualSense Wireless Controller - Grau Camouflage - Prime - über ebay 59,99€",
+      "imageUrl": "https://static.mydealz.de/threads/raw/3VXK4/2885682_1/re/1200x1200/qt/80/2885682_1.jpg",
+      "caption": "🔥 <b>Top Deal | Top-Angebot 🇩🇪</b>\n\n<b>101° - Playstation DualSense Wireless Controller - Grau Camouflage - Prime - über ebay 59,99€</b>\n🏪 MyDealz\n💶 Was: 57.99 € → <b>Now: 57.99 €</b>\n🔻 Save: 0%\n\n#TopDeals #MyDealz #DeutschlandDeals",
+      "buttons": [
+        [
+          {
+            "text": "🔗 Open Deal | Deal öffnen",
+            "url": "https://www.mydealz.de/deals/playstation-dualsense-wireless-controller-grau-camouflage-2885682"
+          }
+        ],
+        [
+          {
+            "text": "📣 Channel",
+            "url": "https://t.me/ofryade"
+          }
+        ]
+      ],
+      "raw": {
+        "store": "MyDealz",
+        "storeTag": "MYDEALZ",
+        "title": "101° - Playstation DualSense Wireless Controller - Grau Camouflage - Prime - über ebay 59,99€",
+        "now": "57.99 €",
+        "was": "57.99 €",
+        "discountPct": 0,
+        "isTop": true,
+        "url": "https://www.mydealz.de/deals/playstation-dualsense-wireless-controller-grau-camouflage-2885682",
+        "imageUrl": "https://static.mydealz.de/threads/raw/3VXK4/2885682_1/re/1200x1200/qt/80/2885682_1.jpg",
+        "hashtags": [
+          "#TopDeals",
+          "#MyDealz",
+          "#DeutschlandDeals"
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-11-29T17:18:09.788Z"
+  "updatedAt": "2026-11-29T23:29:39.101Z"
 }
