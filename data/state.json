@@ -3,9 +3,14 @@
   "slots": {
     "morning": false,
     "noon": false,
-    "evening": false
+    "evening": true
   },
-  "postedKeys": [],
+  "postedKeys": [
+    "mydealz|https://www.mydealz.de/gutscheine/wieder-da-150-eur-neukundengutschrift-bei-swu-schwabenstrom-stadtwerke-ulm-fur-stromneuvertrag-50-eur-kwk-guthaben-abrufen-2865008",
+    "mydealz|https://www.mydealz.de/deals/panasonic-dc-s5-ii-lumix-s-20-60-mm-135-156-s-50-18-rohde-mic-2akku-wandrd-prvke-rucksack-cashback-300eur-1299eur-2866480",
+    "mydealz|https://www.mydealz.de/deals/piasten-pralinen-400-g-bei-kaufland-bis-07112026-fur-748-eurkg-2866231",
+    "zalando|https://www.mydealz.de/deals/nike-sportswear-schuhe-accessoires-zb-nike-air-force-1-07-in-vielen-grossen-von-5365eur-6565eur-lounge-by-zalando-2862814"
+  ],
   "postedHistory": [
     {
       "key": "mydealz|https://www.mydealz.de/deals/kensington-tablethulle-blackbelt-prime-2863777",
