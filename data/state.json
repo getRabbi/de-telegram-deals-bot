@@ -2,10 +2,16 @@
   "date": "2026-12-06",
   "slots": {
     "morning": false,
-    "noon": false,
+    "noon": true,
     "evening": false
   },
-  "postedKeys": [],
+  "postedKeys": [
+    "mydealz|https://www.mydealz.de/deals/osram-smart-wifi-aussenkamera-solar-4mp-2k-qhd-ip66-5200-mah-akku-pir-sensor-alexa-kompatibel-gratis-smart-wlan-matter-eu-stecker-2866424",
+    "mydealz|https://www.mydealz.de/deals/dragon-quest-vii-reimagined-7-nsw-nintendo-switch-amazon-2866264",
+    "mydealz|https://www.mydealz.de/deals/vodafone-black-week-aktion-unlimited-5g-datenvolumen-in-den-tarifen-smart-smlxlxxl-2867533",
+    "mydealz|https://www.mydealz.de/deals/pimax-dream-air-lighthouse-ar-vr-headset-micro-oled-3840x3552-pro-auge-90hz-hfov-110-2867326",
+    "mydealz|https://www.mydealz.de/deals/lichtblick-shoop-80eur-cashback-fur-valide-abschlusse-von-strom-gas-und-warmestrom-produkten-2867457"
+  ],
   "postedHistory": [
     {
       "key": "mydealz|https://www.mydealz.de/deals/amazon-prime-philips-oneblade-intimate-qp193030-fur-3299-eur-statt-3999-eur-im-lokalen-fachhandel-17-gunstiger-2865266",
