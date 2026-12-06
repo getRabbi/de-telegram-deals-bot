@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "slots": {
     "morning": false,
     "noon": false,
@@ -7,26 +7,6 @@
   },
   "postedKeys": [],
   "postedHistory": [
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/planet-of-lana-ps4-ps5-at-ps-store-2864830",
-      "ts": 1795913729834
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/radolfzell-am-bodensee-kostenlose-nutzung-des-stadtbusses-2-stunden-parken-jeden-freitag-sonntag-im-zeitraum-2711-31-lokal-2864815",
-      "ts": 1795913729834
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/gog-crysis-remastered-trilogy-inkl-teil-1-2-und-3-pc-warhead-fur-499eur-2864818",
-      "ts": 1795913729834
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/vodafone-netz-young-samsung-galasy-s26-im-allnetsms-flat-55gb-5g-fur-726eur-mit-gigakombi-606eur-2857789",
-      "ts": 1795913729834
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/lipton-ice-tea-sparkling-peach-eistee-mit-kohlensaure-24-x-033l-spar-abo-2865017",
-      "ts": 1795913729834
-    },
     {
       "key": "mydealz|https://www.mydealz.de/deals/amazon-prime-philips-oneblade-intimate-qp193030-fur-3299-eur-statt-3999-eur-im-lokalen-fachhandel-17-gunstiger-2865266",
       "ts": 1795994974681
