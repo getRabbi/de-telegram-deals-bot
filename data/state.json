@@ -1,34 +1,12 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "slots": {
     "morning": false,
-    "noon": true,
+    "noon": false,
     "evening": false
   },
-  "postedKeys": [
-    "mydealz|https://www.mydealz.de/deals/osram-smart-wifi-aussenkamera-solar-4mp-2k-qhd-ip66-5200-mah-akku-pir-sensor-alexa-kompatibel-gratis-smart-wlan-matter-eu-stecker-2866424",
-    "mydealz|https://www.mydealz.de/deals/dragon-quest-vii-reimagined-7-nsw-nintendo-switch-amazon-2866264",
-    "mydealz|https://www.mydealz.de/deals/vodafone-black-week-aktion-unlimited-5g-datenvolumen-in-den-tarifen-smart-smlxlxxl-2867533",
-    "mydealz|https://www.mydealz.de/deals/pimax-dream-air-lighthouse-ar-vr-headset-micro-oled-3840x3552-pro-auge-90hz-hfov-110-2867326",
-    "mydealz|https://www.mydealz.de/deals/lichtblick-shoop-80eur-cashback-fur-valide-abschlusse-von-strom-gas-und-warmestrom-produkten-2867457"
-  ],
+  "postedKeys": [],
   "postedHistory": [
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/amazon-prime-philips-oneblade-intimate-qp193030-fur-3299-eur-statt-3999-eur-im-lokalen-fachhandel-17-gunstiger-2865266",
-      "ts": 1795994974681
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/6er-pack-old-spice-whitewater-deo-6x-50ml-bei-5-abos-nur-1088-eur-prime-sparabo-2854607",
-      "ts": 1795994974681
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/jeanlen-rosemary-ginger-30ml-eau-de-parfum-lokal-bei-budni-hamburg-berlin-luneburg-10eur-ohne-app-mit-coupon-fur-7eur-2865402",
-      "ts": 1795994974681
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/todimart-t3-abe-e-scooter-mit-bis-zu-20-kmh-36v-78ah-akku-30km-reichweite-85-zoll-reifen-fur-9020eur-aliexpress-2865369",
-      "ts": 1795994974681
-    },
     {
       "key": "mydealz|https://www.mydealz.de/gutscheine/wieder-da-150-eur-neukundengutschrift-bei-swu-schwabenstrom-stadtwerke-ulm-fur-stromneuvertrag-50-eur-kwk-guthaben-abrufen-2865008",
       "ts": 1796112407840
@@ -44,6 +22,26 @@
     {
       "key": "zalando|https://www.mydealz.de/deals/nike-sportswear-schuhe-accessoires-zb-nike-air-force-1-07-in-vielen-grossen-von-5365eur-6565eur-lounge-by-zalando-2862814",
       "ts": 1796112407840
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/osram-smart-wifi-aussenkamera-solar-4mp-2k-qhd-ip66-5200-mah-akku-pir-sensor-alexa-kompatibel-gratis-smart-wlan-matter-eu-stecker-2866424",
+      "ts": 1796607329062
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/dragon-quest-vii-reimagined-7-nsw-nintendo-switch-amazon-2866264",
+      "ts": 1796607329062
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/vodafone-black-week-aktion-unlimited-5g-datenvolumen-in-den-tarifen-smart-smlxlxxl-2867533",
+      "ts": 1796607329062
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/pimax-dream-air-lighthouse-ar-vr-headset-micro-oled-3840x3552-pro-auge-90hz-hfov-110-2867326",
+      "ts": 1796607329062
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/lichtblick-shoop-80eur-cashback-fur-valide-abschlusse-von-strom-gas-und-warmestrom-produkten-2867457",
+      "ts": 1796607329062
     }
   ]
 }
