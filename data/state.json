@@ -2,10 +2,16 @@
   "date": "2026-12-08",
   "slots": {
     "morning": false,
-    "noon": false,
+    "noon": true,
     "evening": false
   },
-  "postedKeys": [],
+  "postedKeys": [
+    "mydealz|https://www.mydealz.de/deals/smyths-toys-2x-lego-star-wars-75431-klonsoldaten-battle-pack-stuckpreis-2299eur-bestpreis-lt-brickmerge-2867222",
+    "mydealz|https://www.mydealz.de/deals/aneng-rt01-digitaler-relais-tester-fur-kfz-relais-4-5-polig-11-25-v-batteriespannungsanzeige-led-statusanzeige-alibaba-nk-2867473",
+    "mydealz|https://www.mydealz.de/deals/die-zeit-print-oder-digital-4-wochen-kostenlos-lesen-2867510",
+    "mydealz|https://www.mydealz.de/deals/shoop-x-aliexpress-nur-heute-20-cashback-bis-zu-80eur-rabatt-2867678",
+    "mydealz|https://www.mydealz.de/deals/joybuy-zendure-solarflow-2400-pro-jetzt-noch-gunstiger-2867638"
+  ],
   "postedHistory": [
     {
       "key": "mydealz|https://www.mydealz.de/gutscheine/wieder-da-150-eur-neukundengutschrift-bei-swu-schwabenstrom-stadtwerke-ulm-fur-stromneuvertrag-50-eur-kwk-guthaben-abrufen-2865008",
