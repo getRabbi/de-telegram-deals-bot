@@ -1,18 +1,11 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "slots": {
-    "morning": true,
+    "morning": false,
     "noon": false,
     "evening": false
   },
-  "postedKeys": [
-    "mydealz|https://www.mydealz.de/deals/prime-sparabo-rockstar-energy-drink-verschiedene-sorten-12x500ml-koffeinhaltig-zb-mango-originalzero-blueberrymint-2854668",
-    "mydealz|https://www.mydealz.de/deals/smyths-toys-bis-zu-50-rabatt-auf-lego-play-doh-star-wars-super-mario-70-cm-weitere-marken-2851757",
-    "mydealz|https://www.mydealz.de/deals/znlyrion-sg216-pro-3838eur-40-kmh-max-5742eur-70kmh-4wd-ferngesteuertes-rennauto-rc-drift-116-massstab-mit-led-lichtern-fur-erwachsene-2870207",
-    "mydealz|https://www.mydealz.de/deals/actionbuldak-spicy-ramen-hot-chicken-70-g-fur-099eur-1414-eurkg-2870072",
-    "mydealz|https://www.mydealz.de/deals/gomibo-black-friday-telefonica-netz-sim-only-allnetsms-flat-50gb-5g-fur-799eurmonat-0eur-anschlussgebuhr-monatlich-kundbar-2870197",
-    "mydealz|https://www.mydealz.de/deals/anycubic-kobra-s1-ace-2-pro-combo-fur-34494-eur-effektiv-30494-eur-mit-topcashback-2870190"
-  ],
+  "postedKeys": [],
   "postedHistory": [
     {
       "key": "mydealz|https://www.mydealz.de/deals/osram-smart-wifi-aussenkamera-solar-4mp-2k-qhd-ip66-5200-mah-akku-pir-sensor-alexa-kompatibel-gratis-smart-wlan-matter-eu-stecker-2866424",
@@ -53,6 +46,30 @@
     {
       "key": "mydealz|https://www.mydealz.de/deals/joybuy-zendure-solarflow-2400-pro-jetzt-noch-gunstiger-2867638",
       "ts": 1796800809986
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/prime-sparabo-rockstar-energy-drink-verschiedene-sorten-12x500ml-koffeinhaltig-zb-mango-originalzero-blueberrymint-2854668",
+      "ts": 1796900272959
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/smyths-toys-bis-zu-50-rabatt-auf-lego-play-doh-star-wars-super-mario-70-cm-weitere-marken-2851757",
+      "ts": 1796900272959
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/znlyrion-sg216-pro-3838eur-40-kmh-max-5742eur-70kmh-4wd-ferngesteuertes-rennauto-rc-drift-116-massstab-mit-led-lichtern-fur-erwachsene-2870207",
+      "ts": 1796900272959
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/actionbuldak-spicy-ramen-hot-chicken-70-g-fur-099eur-1414-eurkg-2870072",
+      "ts": 1796900272959
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/gomibo-black-friday-telefonica-netz-sim-only-allnetsms-flat-50gb-5g-fur-799eurmonat-0eur-anschlussgebuhr-monatlich-kundbar-2870197",
+      "ts": 1796900272959
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/anycubic-kobra-s1-ace-2-pro-combo-fur-34494-eur-effektiv-30494-eur-mit-topcashback-2870190",
+      "ts": 1796900272959
     }
   ]
 }
