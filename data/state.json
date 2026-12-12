@@ -1,11 +1,16 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "slots": {
     "morning": false,
-    "noon": false,
+    "noon": true,
     "evening": false
   },
-  "postedKeys": [],
+  "postedKeys": [
+    "mydealz|https://www.mydealz.de/deals/victorinox-swiss-champ-taschenmesser-multitool-33-funktionen-rot-2862743",
+    "mydealz|https://www.mydealz.de/deals/apogee-spiele-sammlung-ab-085-eur-bis-max-275eur-gog-2862842",
+    "mydealz|https://www.mydealz.de/deals/fischer-meister-box-2870831",
+    "mydealz|https://www.mydealz.de/deals/heissluftfritteuse-bosch-mafd661b4-serie-6-double-stack-air-fryer-gesamtkapazitat-12-liter-2870432"
+  ],
   "postedHistory": [
     {
       "key": "mydealz|https://www.mydealz.de/deals/osram-smart-wifi-aussenkamera-solar-4mp-2k-qhd-ip66-5200-mah-akku-pir-sensor-alexa-kompatibel-gratis-smart-wlan-matter-eu-stecker-2866424",
