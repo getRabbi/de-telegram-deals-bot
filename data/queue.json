@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
     {
       "key": "mydealz|https://www.mydealz.de/deals/glenfiddich-12-jahre-single-malt-scotch-whisky-mit-geschenkverpackung-das-flaschendesign-kann-variieren-2869241",
@@ -2072,7 +2072,155 @@
           "#DeutschlandDeals"
         ]
       }
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/ascory-bank-tagesgeld-ab-01012027-dauerhaft-300-ab-2500-eur-einlage-2894401",
+      "store": "MyDealz",
+      "title": "Ascory Bank Tagesgeld: ab 01.01.2027 dauerhaft 3,00%, ab 2.500 EUR Einlage",
+      "imageUrl": "https://static.mydealz.de/threads/raw/3uLky/2894401_1/re/1200x1200/qt/80/2894401_1.jpg",
+      "caption": "🆕 <b>New Deal | Neuer Deal 🇩🇪</b>\n\n<b>Ascory Bank Tagesgeld: ab 01.01.2027 dauerhaft 3,00%, ab 2.500 EUR Einlage</b>\n🏪 MyDealz\n💶 Was: 2.500 € → <b>Now: 2.500 €</b>\n🔻 Save: 0%\n\n#NeueDeals #MyDealz #DeutschlandDeals",
+      "buttons": [
+        [
+          {
+            "text": "🔗 Open Deal | Deal öffnen",
+            "url": "https://www.mydealz.de/deals/ascory-bank-tagesgeld-ab-01012027-dauerhaft-300-ab-2500-eur-einlage-2894401"
+          }
+        ],
+        [
+          {
+            "text": "📣 Channel",
+            "url": "https://t.me/ofryade"
+          }
+        ]
+      ],
+      "raw": {
+        "store": "MyDealz",
+        "storeTag": "MYDEALZ",
+        "title": "Ascory Bank Tagesgeld: ab 01.01.2027 dauerhaft 3,00%, ab 2.500 EUR Einlage",
+        "now": "2.500 €",
+        "was": "2.500 €",
+        "discountPct": 0,
+        "isTop": false,
+        "url": "https://www.mydealz.de/deals/ascory-bank-tagesgeld-ab-01012027-dauerhaft-300-ab-2500-eur-einlage-2894401",
+        "imageUrl": "https://static.mydealz.de/threads/raw/3uLky/2894401_1/re/1200x1200/qt/80/2894401_1.jpg",
+        "hashtags": [
+          "#NeueDeals",
+          "#MyDealz",
+          "#DeutschlandDeals"
+        ]
+      }
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/7-tage-mittelmeer-kreuzfahrt-inkl-vp-ab-337eur-pp-barcelona-bis-valencia-ua-marseille-florenz-rom-2894381",
+      "store": "MyDealz",
+      "title": "103° - 7 Tage Mittelmeer Kreuzfahrt inkl. VP. ab 337€ p.P. – Barcelona bis Valencia, u.a. Marseille, Florenz & Rom",
+      "imageUrl": "https://static.mydealz.de/threads/raw/S4JiA/2894381_1/re/1200x1200/qt/80/2894381_1.jpg",
+      "caption": "🔥 <b>Top Deal | Top-Angebot 🇩🇪</b>\n\n<b>103° - 7 Tage Mittelmeer Kreuzfahrt inkl. VP. ab 337€ p.P. – Barcelona bis Valencia, u.a. Marseille, Florenz &amp; Rom</b>\n🏪 MyDealz\n💶 Was: 699 € → <b>Now: 699 €</b>\n🔻 Save: 0%\n\n#TopDeals #MyDealz #DeutschlandDeals",
+      "buttons": [
+        [
+          {
+            "text": "🔗 Open Deal | Deal öffnen",
+            "url": "https://www.mydealz.de/deals/7-tage-mittelmeer-kreuzfahrt-inkl-vp-ab-337eur-pp-barcelona-bis-valencia-ua-marseille-florenz-rom-2894381"
+          }
+        ],
+        [
+          {
+            "text": "📣 Channel",
+            "url": "https://t.me/ofryade"
+          }
+        ]
+      ],
+      "raw": {
+        "store": "MyDealz",
+        "storeTag": "MYDEALZ",
+        "title": "103° - 7 Tage Mittelmeer Kreuzfahrt inkl. VP. ab 337€ p.P. – Barcelona bis Valencia, u.a. Marseille, Florenz & Rom",
+        "now": "699 €",
+        "was": "699 €",
+        "discountPct": 0,
+        "isTop": true,
+        "url": "https://www.mydealz.de/deals/7-tage-mittelmeer-kreuzfahrt-inkl-vp-ab-337eur-pp-barcelona-bis-valencia-ua-marseille-florenz-rom-2894381",
+        "imageUrl": "https://static.mydealz.de/threads/raw/S4JiA/2894381_1/re/1200x1200/qt/80/2894381_1.jpg",
+        "hashtags": [
+          "#TopDeals",
+          "#MyDealz",
+          "#DeutschlandDeals"
+        ]
+      }
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/nintendo-switch-2-silver-pines-metroidvania-horror-auch-bei-playstationsteam-2894364",
+      "store": "MyDealz",
+      "title": "100° - Nintendo Switch (2) - Silver Pines - Metroidvania Horror (auch bei Playstation/Steam)",
+      "imageUrl": "https://static.mydealz.de/threads/raw/5vBhb/2894364_1/re/1200x1200/qt/80/2894364_1.jpg",
+      "caption": "🔥 <b>Top Deal | Top-Angebot 🇩🇪</b>\n\n<b>100° - Nintendo Switch (2) - Silver Pines - Metroidvania Horror (auch bei Playstation/Steam)</b>\n🏪 MyDealz\n💶 Was: 20.39 € → <b>Now: 20.39 €</b>\n🔻 Save: 0%\n\n#TopDeals #MyDealz #DeutschlandDeals",
+      "buttons": [
+        [
+          {
+            "text": "🔗 Open Deal | Deal öffnen",
+            "url": "https://www.mydealz.de/deals/nintendo-switch-2-silver-pines-metroidvania-horror-auch-bei-playstationsteam-2894364"
+          }
+        ],
+        [
+          {
+            "text": "📣 Channel",
+            "url": "https://t.me/ofryade"
+          }
+        ]
+      ],
+      "raw": {
+        "store": "MyDealz",
+        "storeTag": "MYDEALZ",
+        "title": "100° - Nintendo Switch (2) - Silver Pines - Metroidvania Horror (auch bei Playstation/Steam)",
+        "now": "20.39 €",
+        "was": "20.39 €",
+        "discountPct": 0,
+        "isTop": true,
+        "url": "https://www.mydealz.de/deals/nintendo-switch-2-silver-pines-metroidvania-horror-auch-bei-playstationsteam-2894364",
+        "imageUrl": "https://static.mydealz.de/threads/raw/5vBhb/2894364_1/re/1200x1200/qt/80/2894364_1.jpg",
+        "hashtags": [
+          "#TopDeals",
+          "#MyDealz",
+          "#DeutschlandDeals"
+        ]
+      }
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/globus-gratis-kostenlos-felix-play-tubes-und-sauce-time-2894317",
+      "store": "MyDealz",
+      "title": "107° - [ Globus Markthalle ] Gratis (kostenlos) Felix Play Tubes und Sauce Time",
+      "imageUrl": "https://static.mydealz.de/threads/raw/y21S7/2894317_1/re/1200x1200/qt/80/2894317_1.jpg",
+      "caption": "🔥 <b>Top Deal | Top-Angebot 🇩🇪</b>\n\n<b>107° - [ Globus Markthalle ] Gratis (kostenlos) Felix Play Tubes und Sauce Time</b>\n🏪 MyDealz\n💶 Was: 0.56 € → <b>Now: 0.56 €</b>\n🔻 Save: 0%\n\n#TopDeals #MyDealz #DeutschlandDeals",
+      "buttons": [
+        [
+          {
+            "text": "🔗 Open Deal | Deal öffnen",
+            "url": "https://www.mydealz.de/deals/globus-gratis-kostenlos-felix-play-tubes-und-sauce-time-2894317"
+          }
+        ],
+        [
+          {
+            "text": "📣 Channel",
+            "url": "https://t.me/ofryade"
+          }
+        ]
+      ],
+      "raw": {
+        "store": "MyDealz",
+        "storeTag": "MYDEALZ",
+        "title": "107° - [ Globus Markthalle ] Gratis (kostenlos) Felix Play Tubes und Sauce Time",
+        "now": "0.56 €",
+        "was": "0.56 €",
+        "discountPct": 0,
+        "isTop": true,
+        "url": "https://www.mydealz.de/deals/globus-gratis-kostenlos-felix-play-tubes-und-sauce-time-2894317",
+        "imageUrl": "https://static.mydealz.de/threads/raw/y21S7/2894317_1/re/1200x1200/qt/80/2894317_1.jpg",
+        "hashtags": [
+          "#TopDeals",
+          "#MyDealz",
+          "#DeutschlandDeals"
+        ]
+      }
     }
   ],
-  "updatedAt": "2026-12-12T11:36:42.562Z"
+  "updatedAt": "2026-12-13T03:32:11.431Z"
 }

@@ -1,16 +1,11 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "slots": {
     "morning": false,
-    "noon": true,
+    "noon": false,
     "evening": false
   },
-  "postedKeys": [
-    "mydealz|https://www.mydealz.de/deals/victorinox-swiss-champ-taschenmesser-multitool-33-funktionen-rot-2862743",
-    "mydealz|https://www.mydealz.de/deals/apogee-spiele-sammlung-ab-085-eur-bis-max-275eur-gog-2862842",
-    "mydealz|https://www.mydealz.de/deals/fischer-meister-box-2870831",
-    "mydealz|https://www.mydealz.de/deals/heissluftfritteuse-bosch-mafd661b4-serie-6-double-stack-air-fryer-gesamtkapazitat-12-liter-2870432"
-  ],
+  "postedKeys": [],
   "postedHistory": [
     {
       "key": "mydealz|https://www.mydealz.de/deals/osram-smart-wifi-aussenkamera-solar-4mp-2k-qhd-ip66-5200-mah-akku-pir-sensor-alexa-kompatibel-gratis-smart-wlan-matter-eu-stecker-2866424",
@@ -75,6 +70,22 @@
     {
       "key": "mydealz|https://www.mydealz.de/deals/anycubic-kobra-s1-ace-2-pro-combo-fur-34494-eur-effektiv-30494-eur-mit-topcashback-2870190",
       "ts": 1796900272959
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/victorinox-swiss-champ-taschenmesser-multitool-33-funktionen-rot-2862743",
+      "ts": 1797132726907
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/apogee-spiele-sammlung-ab-085-eur-bis-max-275eur-gog-2862842",
+      "ts": 1797132726907
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/fischer-meister-box-2870831",
+      "ts": 1797132726907
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/heissluftfritteuse-bosch-mafd661b4-serie-6-double-stack-air-fryer-gesamtkapazitat-12-liter-2870432",
+      "ts": 1797132726907
     }
   ]
 }
