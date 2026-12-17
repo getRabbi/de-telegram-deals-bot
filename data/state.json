@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "slots": {
     "morning": false,
     "noon": false,
@@ -7,26 +7,6 @@
   },
   "postedKeys": [],
   "postedHistory": [
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/smyths-toys-2x-lego-star-wars-75431-klonsoldaten-battle-pack-stuckpreis-2299eur-bestpreis-lt-brickmerge-2867222",
-      "ts": 1796800809986
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/aneng-rt01-digitaler-relais-tester-fur-kfz-relais-4-5-polig-11-25-v-batteriespannungsanzeige-led-statusanzeige-alibaba-nk-2867473",
-      "ts": 1796800809986
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/die-zeit-print-oder-digital-4-wochen-kostenlos-lesen-2867510",
-      "ts": 1796800809986
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/shoop-x-aliexpress-nur-heute-20-cashback-bis-zu-80eur-rabatt-2867678",
-      "ts": 1796800809986
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/joybuy-zendure-solarflow-2400-pro-jetzt-noch-gunstiger-2867638",
-      "ts": 1796800809986
-    },
     {
       "key": "mydealz|https://www.mydealz.de/deals/prime-sparabo-rockstar-energy-drink-verschiedene-sorten-12x500ml-koffeinhaltig-zb-mango-originalzero-blueberrymint-2854668",
       "ts": 1796900272959
