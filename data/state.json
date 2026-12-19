@@ -1,11 +1,18 @@
 {
   "date": "2026-12-19",
   "slots": {
-    "morning": false,
+    "morning": true,
     "noon": false,
     "evening": false
   },
-  "postedKeys": [],
+  "postedKeys": [
+    "mydealz|https://www.mydealz.de/deals/glenfiddich-12-jahre-single-malt-scotch-whisky-mit-geschenkverpackung-das-flaschendesign-kann-variieren-2869241",
+    "mydealz|https://www.mydealz.de/deals/mini-sammeldeal-fiskars-2tlg-spaltaxt-set-x32-mit-klappsage-2870862",
+    "mydealz|https://www.mydealz.de/deals/lenor-pods-aprilfrisch-waschmittel-76-waschen-mit-spar-abo-2870964",
+    "mydealz|https://www.mydealz.de/deals/kaufland-3eur-sofortrabatt-ab-45eur-mindesteinkaufswert-19-21-november-im-markt-xtra-app-kunden-einsatz-von-50-xtra-punkten-2871012",
+    "mydealz|https://www.mydealz.de/deals/corporate-benefits-gta-6-vi-ps5-und-xbox-fur-6586eur-bei-muller-2871303",
+    "mydealz|https://www.mydealz.de/deals/2x-ledvance-akku-arbeitsleuchte-fur-4995eur-895eur-vsk-mit-hohenverstellbarem-stativ-2000-lumen-ip-54-2871281"
+  ],
   "postedHistory": [
     {
       "key": "mydealz|https://www.mydealz.de/deals/victorinox-swiss-champ-taschenmesser-multitool-33-funktionen-rot-2862743",
