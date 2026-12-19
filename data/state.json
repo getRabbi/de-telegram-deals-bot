@@ -3,7 +3,7 @@
   "slots": {
     "morning": true,
     "noon": false,
-    "evening": false
+    "evening": true
   },
   "postedKeys": [
     "mydealz|https://www.mydealz.de/deals/glenfiddich-12-jahre-single-malt-scotch-whisky-mit-geschenkverpackung-das-flaschendesign-kann-variieren-2869241",
@@ -11,7 +11,11 @@
     "mydealz|https://www.mydealz.de/deals/lenor-pods-aprilfrisch-waschmittel-76-waschen-mit-spar-abo-2870964",
     "mydealz|https://www.mydealz.de/deals/kaufland-3eur-sofortrabatt-ab-45eur-mindesteinkaufswert-19-21-november-im-markt-xtra-app-kunden-einsatz-von-50-xtra-punkten-2871012",
     "mydealz|https://www.mydealz.de/deals/corporate-benefits-gta-6-vi-ps5-und-xbox-fur-6586eur-bei-muller-2871303",
-    "mydealz|https://www.mydealz.de/deals/2x-ledvance-akku-arbeitsleuchte-fur-4995eur-895eur-vsk-mit-hohenverstellbarem-stativ-2000-lumen-ip-54-2871281"
+    "mydealz|https://www.mydealz.de/deals/2x-ledvance-akku-arbeitsleuchte-fur-4995eur-895eur-vsk-mit-hohenverstellbarem-stativ-2000-lumen-ip-54-2871281",
+    "mydealz|https://www.mydealz.de/deals/21-rabatt-auf-connetix-magnetbausteine-2871945",
+    "mydealz|https://www.mydealz.de/deals/lego-creator-3-in-1-magisches-einhorn-31140-aka-hornie-das-lsd-pferd-bzw-rainbow-star-wars-millennium-falcon-amazon-prime-2870866",
+    "mydealz|https://www.mydealz.de/deals/freebie-vokabelfighter-pro-1-jahr-kostenlos-endet-automatisch-2871865",
+    "mydealz|https://www.mydealz.de/deals/peloton-fitness-bikes-indoor-cross-training-bikes-fur-workouts-zu-hause-2870349"
   ],
   "postedHistory": [
     {
