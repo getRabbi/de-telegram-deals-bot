@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "slots": {
     "morning": false,
     "noon": false,
@@ -7,22 +7,6 @@
   },
   "postedKeys": [],
   "postedHistory": [
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/victorinox-swiss-champ-taschenmesser-multitool-33-funktionen-rot-2862743",
-      "ts": 1797132726907
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/apogee-spiele-sammlung-ab-085-eur-bis-max-275eur-gog-2862842",
-      "ts": 1797132726907
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/fischer-meister-box-2870831",
-      "ts": 1797132726907
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/heissluftfritteuse-bosch-mafd661b4-serie-6-double-stack-air-fryer-gesamtkapazitat-12-liter-2870432",
-      "ts": 1797132726907
-    },
     {
       "key": "mydealz|https://www.mydealz.de/deals/glenfiddich-12-jahre-single-malt-scotch-whisky-mit-geschenkverpackung-das-flaschendesign-kann-variieren-2869241",
       "ts": 1797723514984
