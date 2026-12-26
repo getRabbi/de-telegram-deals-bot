@@ -1,11 +1,18 @@
 {
   "date": "2026-12-26",
   "slots": {
-    "morning": false,
+    "morning": true,
     "noon": false,
     "evening": false
   },
-  "postedKeys": [],
+  "postedKeys": [
+    "mydealz|https://www.mydealz.de/deals/playmobil-country-72165-idyllischer-gemusegarten-112-teile-2-figuren-ab-4-jahren-amazon-prime-joybuy-zzgl-399eur-vsk-2869027",
+    "mydealz|https://www.mydealz.de/deals/marantz-cinema-70s-serie-2-slim-line-av-receiver-2878064",
+    "mydealz|https://www.mydealz.de/deals/httpswwwamazondephilips-hue-doppelpack-millionen-kompatibeldpb07fydgd7r-2873200",
+    "mydealz|https://www.mydealz.de/deals/ka-bar-becker-bk2-outdoor-messer-sehr-stabil-422g-1095-klinge-133-cm-nicht-42a-konform-2875450",
+    "mydealz|https://www.mydealz.de/deals/snackautomat-im-angebot-2862345",
+    "mydealz|https://www.mydealz.de/deals/samsung-wf90h09c4st2-bespoke-ai-waschmaschine-9-kg-1400-umin-eek-a-ai-wash-ecobubble-7-zoll-touchdisplay-2878008"
+  ],
   "postedHistory": [
     {
       "key": "mydealz|https://www.mydealz.de/deals/glenfiddich-12-jahre-single-malt-scotch-whisky-mit-geschenkverpackung-das-flaschendesign-kann-variieren-2869241",
