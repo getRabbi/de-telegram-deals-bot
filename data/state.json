@@ -3,9 +3,14 @@
   "slots": {
     "morning": false,
     "noon": false,
-    "evening": false
+    "evening": true
   },
-  "postedKeys": [],
+  "postedKeys": [
+    "mydealz|https://www.mydealz.de/deals/new-york-city-usa-im-5-luxus-hotel-11-howard-in-soho-inkl-direktflug-fur-2-personen-jan-2877969",
+    "mydealz|https://www.mydealz.de/deals/iniu-45w-powerbank-10000mah-black-friday-amazon-2878969",
+    "mydealz|https://www.mydealz.de/deals/cb-apple-watch-ultra-4-2878861",
+    "mydealz|https://www.mydealz.de/deals/parfumdreams-uber-geizhalscb-dior-homme-intense-eau-de-parfum-50ml100150ml-fur-515171918696eur-2878972"
+  ],
   "postedHistory": [
     {
       "key": "mydealz|https://www.mydealz.de/deals/glenfiddich-12-jahre-single-malt-scotch-whisky-mit-geschenkverpackung-das-flaschendesign-kann-variieren-2869241",
