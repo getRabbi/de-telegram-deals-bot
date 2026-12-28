@@ -1,57 +1,12 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slots": {
     "morning": false,
     "noon": false,
-    "evening": true
+    "evening": false
   },
-  "postedKeys": [
-    "mydealz|https://www.mydealz.de/deals/new-york-city-usa-im-5-luxus-hotel-11-howard-in-soho-inkl-direktflug-fur-2-personen-jan-2877969",
-    "mydealz|https://www.mydealz.de/deals/iniu-45w-powerbank-10000mah-black-friday-amazon-2878969",
-    "mydealz|https://www.mydealz.de/deals/cb-apple-watch-ultra-4-2878861",
-    "mydealz|https://www.mydealz.de/deals/parfumdreams-uber-geizhalscb-dior-homme-intense-eau-de-parfum-50ml100150ml-fur-515171918696eur-2878972"
-  ],
+  "postedKeys": [],
   "postedHistory": [
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/glenfiddich-12-jahre-single-malt-scotch-whisky-mit-geschenkverpackung-das-flaschendesign-kann-variieren-2869241",
-      "ts": 1797723514984
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/mini-sammeldeal-fiskars-2tlg-spaltaxt-set-x32-mit-klappsage-2870862",
-      "ts": 1797723514984
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/lenor-pods-aprilfrisch-waschmittel-76-waschen-mit-spar-abo-2870964",
-      "ts": 1797723514984
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/kaufland-3eur-sofortrabatt-ab-45eur-mindesteinkaufswert-19-21-november-im-markt-xtra-app-kunden-einsatz-von-50-xtra-punkten-2871012",
-      "ts": 1797723514984
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/corporate-benefits-gta-6-vi-ps5-und-xbox-fur-6586eur-bei-muller-2871303",
-      "ts": 1797723514984
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/2x-ledvance-akku-arbeitsleuchte-fur-4995eur-895eur-vsk-mit-hohenverstellbarem-stativ-2000-lumen-ip-54-2871281",
-      "ts": 1797723514984
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/21-rabatt-auf-connetix-magnetbausteine-2871945",
-      "ts": 1797723514984
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/lego-creator-3-in-1-magisches-einhorn-31140-aka-hornie-das-lsd-pferd-bzw-rainbow-star-wars-millennium-falcon-amazon-prime-2870866",
-      "ts": 1797723514984
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/freebie-vokabelfighter-pro-1-jahr-kostenlos-endet-automatisch-2871865",
-      "ts": 1797723514984
-    },
-    {
-      "key": "mydealz|https://www.mydealz.de/deals/peloton-fitness-bikes-indoor-cross-training-bikes-fur-workouts-zu-hause-2870349",
-      "ts": 1797723514984
-    },
     {
       "key": "mydealz|https://www.mydealz.de/deals/playmobil-country-72165-idyllischer-gemusegarten-112-teile-2-figuren-ab-4-jahren-amazon-prime-joybuy-zzgl-399eur-vsk-2869027",
       "ts": 1798326828480
@@ -75,6 +30,22 @@
     {
       "key": "mydealz|https://www.mydealz.de/deals/samsung-wf90h09c4st2-bespoke-ai-waschmaschine-9-kg-1400-umin-eek-a-ai-wash-ecobubble-7-zoll-touchdisplay-2878008",
       "ts": 1798326828480
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/new-york-city-usa-im-5-luxus-hotel-11-howard-in-soho-inkl-direktflug-fur-2-personen-jan-2877969",
+      "ts": 1798422558508
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/iniu-45w-powerbank-10000mah-black-friday-amazon-2878969",
+      "ts": 1798422558508
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/cb-apple-watch-ultra-4-2878861",
+      "ts": 1798422558508
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/parfumdreams-uber-geizhalscb-dior-homme-intense-eau-de-parfum-50ml100150ml-fur-515171918696eur-2878972",
+      "ts": 1798422558508
     }
   ]
 }
