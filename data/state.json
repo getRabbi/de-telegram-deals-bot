@@ -1,17 +1,11 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "slots": {
     "morning": false,
-    "noon": true,
+    "noon": false,
     "evening": false
   },
-  "postedKeys": [
-    "mydealz|https://www.mydealz.de/deals/hahnchenflugel-99ckg-lokal-12679-berlin-mixmarkt-2878924",
-    "mydealz|https://www.mydealz.de/deals/original-telekom-google-pixel-11-pro-xl-im-magenta-allnetsms-flat-90gb-5g-fur-3995eurmonat-22995eur-240eur-telekom-cashback-2880995",
-    "mydealz|https://www.mydealz.de/deals/paulaner-spezi-und-zero-20x05liter-kasten-949eur-2311-281126-kaufland-isernhagen-2880980",
-    "mydealz|https://www.mydealz.de/deals/telekomvodafone-netz-motorola-edge-70-plus-256gb-neu-414eur-mit-high-mobile-allnetsms-flat-30gb-339eur-150gb-5g-otelo-389eur-2880987",
-    "mydealz|https://www.mydealz.de/deals/jazwares-pluschfigurkuscheltier-pokemon-winter-bisasam-mit-weihnachtsmutze-20-cm-fur-999-euro-amazon-prime-2880908"
-  ],
+  "postedKeys": [],
   "postedHistory": [
     {
       "key": "mydealz|https://www.mydealz.de/deals/playmobil-country-72165-idyllischer-gemusegarten-112-teile-2-figuren-ab-4-jahren-amazon-prime-joybuy-zzgl-399eur-vsk-2869027",
@@ -52,6 +46,26 @@
     {
       "key": "mydealz|https://www.mydealz.de/deals/parfumdreams-uber-geizhalscb-dior-homme-intense-eau-de-parfum-50ml100150ml-fur-515171918696eur-2878972",
       "ts": 1798422558508
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/hahnchenflugel-99ckg-lokal-12679-berlin-mixmarkt-2878924",
+      "ts": 1798592397428
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/original-telekom-google-pixel-11-pro-xl-im-magenta-allnetsms-flat-90gb-5g-fur-3995eurmonat-22995eur-240eur-telekom-cashback-2880995",
+      "ts": 1798592397428
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/paulaner-spezi-und-zero-20x05liter-kasten-949eur-2311-281126-kaufland-isernhagen-2880980",
+      "ts": 1798592397428
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/telekomvodafone-netz-motorola-edge-70-plus-256gb-neu-414eur-mit-high-mobile-allnetsms-flat-30gb-339eur-150gb-5g-otelo-389eur-2880987",
+      "ts": 1798592397428
+    },
+    {
+      "key": "mydealz|https://www.mydealz.de/deals/jazwares-pluschfigurkuscheltier-pokemon-winter-bisasam-mit-weihnachtsmutze-20-cm-fur-999-euro-amazon-prime-2880908",
+      "ts": 1798592397428
     }
   ]
 }
