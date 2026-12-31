@@ -3,9 +3,14 @@
   "slots": {
     "morning": false,
     "noon": false,
-    "evening": false
+    "evening": true
   },
-  "postedKeys": [],
+  "postedKeys": [
+    "mydealz|https://www.mydealz.de/deals/asus-grafikkarten-75-cashback-rx-9060-xt-16gb-white-fur-589eur-rx-9070-prime-evo-fur-811eur-9070-gre-fur-735eur-2885704",
+    "mydealz|https://www.mydealz.de/deals/3d-nand-tlc-pcie-40-nvme-ssd-mit-1tb-sandisk-optimus-gx-7100-2885527",
+    "mydealz|https://www.mydealz.de/deals/bei-muller-erhaltet-ihr-ab-morgen-30112026-ua-den-lavazza-espresso-fur-1499-eurkg-respektive-mit-der-muller-app-fur-1399-eurkg-2885688",
+    "mydealz|https://www.mydealz.de/deals/playstation-dualsense-wireless-controller-grau-camouflage-2885682"
+  ],
   "postedHistory": [
     {
       "key": "mydealz|https://www.mydealz.de/deals/playmobil-country-72165-idyllischer-gemusegarten-112-teile-2-figuren-ab-4-jahren-amazon-prime-joybuy-zzgl-399eur-vsk-2869027",
