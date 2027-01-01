@@ -2,10 +2,16 @@
   "date": "2027-01-01",
   "slots": {
     "morning": false,
-    "noon": false,
+    "noon": true,
     "evening": false
   },
-  "postedKeys": [],
+  "postedKeys": [
+    "mydealz|https://www.mydealz.de/deals/lokal-kaufland-erlangen-zentrum-ost-5-eur-rabatt-ohne-punkteinsatz-alles-neu-nach-umbau-2885313",
+    "mydealz|https://www.mydealz.de/deals/holab-coca-cola-fanta-etc-in-der-125l-flasche-zum-literpreis-von-067eur-2886666",
+    "mydealz|https://www.mydealz.de/deals/chip-download-adventskalender-zahlreiche-kaufprogramme-e-books-spiele-und-videotutorials-geschenkt-2886494",
+    "mydealz|https://www.mydealz.de/deals/philips-i9000-prestige-ultra-xp940031-nass-trockenrasierer-mit-trimmer-ladestander-360-kopfe-skiniq-pro-5-rasiermodi-bis-60-min-2876049",
+    "mydealz|https://www.mydealz.de/deals/eff-259350eur-14-macbook-pro-mit-proled-xdr-space-black-2890192"
+  ],
   "postedHistory": [
     {
       "key": "mydealz|https://www.mydealz.de/deals/playmobil-country-72165-idyllischer-gemusegarten-112-teile-2-figuren-ab-4-jahren-amazon-prime-joybuy-zzgl-399eur-vsk-2869027",
