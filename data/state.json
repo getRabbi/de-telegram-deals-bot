@@ -1,11 +1,18 @@
 {
   "date": "2027-01-02",
   "slots": {
-    "morning": false,
+    "morning": true,
     "noon": false,
     "evening": false
   },
-  "postedKeys": [],
+  "postedKeys": [
+    "mydealz|https://www.mydealz.de/deals/veepee-poltrona-frau-sammeldeal-soffi-small-montera-vanity-fair-und-dezza-24-ab-58678-eur-2852114",
+    "mydealz|https://www.mydealz.de/deals/ikea-ludwigsburg-strala-schneemann-standleuchte-2890284",
+    "mydealz|https://www.mydealz.de/deals/artemide-nessino-design-tischlampe-eff-125eur-mit-topcashback-2890328",
+    "mydealz|https://www.mydealz.de/deals/aeg-6000-akku-stielstaubsauger-ap61ab21ex-216-v-bis-40-min-laufzeit-beutellos-05-l-behalter-led-licht-25-kg-2890378",
+    "mydealz|https://www.mydealz.de/deals/lubbe-audio-geisterjager-john-sinclair-gratis-horbuch-sprecher-dietmar-wunder-hollische-nacht-heilige-nacht-ua-2891816",
+    "mydealz|https://www.mydealz.de/deals/playstation-sony-ps5-dualsense-wireless-controller-weiss-2891815"
+  ],
   "postedHistory": [
     {
       "key": "mydealz|https://www.mydealz.de/deals/playmobil-country-72165-idyllischer-gemusegarten-112-teile-2-figuren-ab-4-jahren-amazon-prime-joybuy-zzgl-399eur-vsk-2869027",
